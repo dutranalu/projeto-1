@@ -1,0 +1,140 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+body {
+  background-color: #ffe6f0;
+  color: #333;
+}
+
+
+header {
+  background-color: #ffd6ea;
+  padding: 20px;
+}
+
+.menu {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+}
+
+.menu a {
+  text-decoration: none;
+  color: #ff3399;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.menu a:hover {
+  color: #ff66b2;
+}
+
+
+.hero {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  padding: 60px 10%;
+  background-color: #ffe6f0;
+}
+
+.hero-text h1 {
+  font-size: 48px;
+  color: #ff3399;
+}
+
+.hero-text span {
+  color: #ff66b2;
+}
+
+.hero-text p {
+  margin: 20px 0;
+  font-size: 18px;
+}
+
+.btn {
+  background-color: #ff3399;
+  color: white;
+  border: none;
+  padding: 12px 25px;
+  border-radius: 25px;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.btn:hover {
+  background-color: #ff66b2;
+}
+
+.hero-image img {
+  width: 400px;
+  mix-blend-mode: color-burn;
+}
+
+
+.dips {
+  background-color: #ffd6ea;
+  padding: 50px 0;
+  text-align: center;
+  position: relative;
+}
+
+.drip {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 40px;
+  background: url('drip.png') repeat-x;
+}
+
+.dips-container {
+  display: flex;
+  justify-content: center;
+  gap: 50px;
+  margin-top: 40px;
+}
+
+.dip {
+  background: #fff;
+  padding: 20px;
+  border-radius: 20px;
+  width: 220px;
+}
+
+.dip img {
+  width: 100%;
+  border-radius: 50%;
+}
+
+
+.build {
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  padding: 60px 10%;
+}
+
+.build-image img {
+  width: 350px;
+}
+
+.build-options h2 {
+  color: #ff3399;
+  margin-bottom: 20px;
+}
+
+select {
+  display: block;
+  margin-bottom: 15px;
+  padding: 10px;
+  border-radius: 20px;
+  border: 2px solid #ff3399;
+  width: 220px;
+}
